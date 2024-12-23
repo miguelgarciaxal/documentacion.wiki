@@ -29,8 +29,6 @@ Tables in the wiki:
 | Tarea | Úselo para proporcionar información instructiva, respondiendo la pregunta "¿Cómo hacer esto?" |
 | Referencia | Úselo para proporcionar información adicional, como una tabla con valores de referencia o información adicional. |
 
-![image](https://www.xaldigital.com/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-21-at-12.29.51-PM-scaled.jpeg)
-
 <div align="left">
       <a href="https://www.youtube.com/watch?v=CZIn0G4tg68&ab_channel=XalDigital">
          <img src="https://www.xaldigital.com/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-21-at-12.29.51-PM-scaled.jpeg" style="width:100%;">
