@@ -1,16 +1,23 @@
 # Encabezado 1
 Documentacion creada para el proyecto IZZI
 ## Encabezado 2
-# Table of Contents
+# Tabla de contenidos
 1. [Titulo de la documentación](#Titulo-de-la-documentación)
 2. [Subtitulo de la documentación 1](#Subtitulo-de-la-documentación-1)
+3. [Subtitulo de la documentación 2](#Subtitulo-de-la-documentación-2)
 
 
-# Titulo de la documentación
+
+# Titulo de la documentación (Como instalar / A que APIS se conecta / Guía del usuario)
 ## Subtitulo de la documentación 1
-Here comes my text. The next one is a set of steps:
-1. Step 1.
-2. Step 2....
+Texto sobre de que va esta parte. Siga los siguientes pasos:
+1. Paso 1.
+2. Paso 2....
+
+## Subtitulo de la documentación 2
+Texto sobre de que va esta parte. Siga los siguientes pasos:
+1. Paso 1.
+2. Paso 2....
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 * 1. 1. 1. 
