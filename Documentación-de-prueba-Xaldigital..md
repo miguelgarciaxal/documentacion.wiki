@@ -21,9 +21,6 @@ Texto sobre de que va esta parte. Siga los siguientes pasos:
 
 Contacto: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
-| col1 | col2| col3 |
---- | --- | ---
-
 Tables in the wiki:
 
 | **Tipo de información** | **Descripción** |
