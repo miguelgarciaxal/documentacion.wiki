@@ -1,6 +1,5 @@
 # Encabezado 1
 Documentacion creada para el proyecto IZZI
-## Encabezado 2
 # Tabla de contenidos
 1. [Titulo de la documentación](#Titulo-de-la-documentación)
 2. [Subtitulo de la documentación 1](#Subtitulo-de-la-documentación-1)
