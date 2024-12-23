@@ -19,12 +19,7 @@ Texto sobre de que va esta parte. Siga los siguientes pasos:
 1. Paso 1.
 2. Paso 2....
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
-* 1. 1. 1. 
-1. 
-1. 
-
-> text for a quote 
+Contacto: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 | col1 | col2| col3 |
 --- | --- | ---
